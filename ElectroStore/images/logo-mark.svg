@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">ElectroStore</title>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172d4a"/><stop offset="1" stop-color="#0b1729"/></linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39e7d1"/><stop offset="1" stop-color="#10a9d2"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="19" fill="url(#surface)"/>
+  <path d="M36 8 17 34h12l-2 22 20-29H34z" fill="url(#bolt)"/>
+  <path d="M12 12h10" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-linecap="round"/>
+</svg>

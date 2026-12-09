@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | ElectroStore</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo" aria-label="ElectroStore home"><svg class="logo-mark" viewBox="0 0 64 64" role="img" aria-label="ElectroStore logo" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="logoSurface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172d4a"/><stop offset="1" stop-color="#0b1729"/></linearGradient><linearGradient id="logoBolt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39e7d1"/><stop offset="1" stop-color="#10a9d2"/></linearGradient></defs>
+<rect x="2" y="2" width="60" height="60" rx="19" fill="url(#logoSurface)"/><path d="M36 8 17 34h12l-2 22 20-29H34z" fill="url(#logoBolt)"/><path d="M12 12h10" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-linecap="round"/>
+</svg><span class="brand-name">Electro<span>Store</span></span></a>
+        <div class="navigation">
+            <a href="index.html">Home</a>
+            <a href="cart.html">Back to Cart</a>
+        </div>
+    </nav>
+
+    <main class="page-container">
+        <h1>Checkout</h1>
+
+        <div id="checkout-empty" class="empty-message" hidden>
+            Your cart is empty.
+            <a href="index.html">Continue Shopping</a>
+        </div>
+
+        <div class="checkout-layout" id="checkout-content">
+            <section class="checkout-form-section order-status">
+                <span class="order-kicker">ORDERING</span>
+                <h2>Choose how you would like to pay</h2>
+                <p>Select your preferred payment method to complete your order.</p>
+                <fieldset class="payment-choices">
+                    <legend>Preferred payment method</legend>
+                    <label class="payment-choice">
+                        <input type="radio" name="payment-method" value="UPI">
+                        <span><strong>UPI</strong><small>Pay using your preferred UPI app</small></span>
+                    </label>
+                    <label class="payment-choice">
+                        <input type="radio" name="payment-method" value="Cash on Delivery">
+                        <span><strong>Cash on Delivery</strong><small>Pay when your order is delivered</small></span>
+                    </label>
+                    <label class="payment-choice">
+                        <input type="radio" name="payment-method" value="Card or Net Banking">
+                        <span><strong>Card or Net Banking</strong><small>Pay using a card or online banking</small></span>
+                    </label>
+                </fieldset>
+                <button class="primary-btn full-btn" id="confirm-order" type="button">Complete Payment</button>
+                <a class="secondary-btn" href="index.html#products">Continue shopping</a>
+            </section>
+
+            <aside class="checkout-summary">
+                <h2>Your Selection</h2>
+                <div id="checkout-items"></div>
+
+                <hr>
+
+                <div class="summary-line summary-total">
+                    <strong>Total Amount</strong>
+                    <strong id="checkout-total">₹0</strong>
+                </div>
+            </aside>
+        </div>
+
+        <section class="order-confirmation" id="order-confirmation" hidden aria-live="polite" aria-labelledby="confirmation-title">
+            <div class="confirmation-check" aria-hidden="true">✓</div>
+            <span class="order-kicker">ORDER CONFIRMED</span>
+            <h2 id="confirmation-title">Payment successful!</h2>
+            <p id="confirmation-payment"></p>
+            <p class="confirmation-reference">Order number: <strong id="confirmation-number"></strong></p>
+            <div id="confirmation-items"></div>
+            <div class="summary-line summary-total"><strong>Total</strong><strong id="confirmation-total"></strong></div>
+            <a class="primary-btn" href="index.html#products">Continue shopping</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 ElectroStore. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
